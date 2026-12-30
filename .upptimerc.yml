@@ -1,30 +1,30 @@
 # Uptime for the Pappas Productions, LLC websites.
 # Static sites only. The Render backends are left out on purpose: a check every
 # 5 minutes would keep the free instances awake and burn the 750 free hours.
-owner: nick123pappas
+owner: pappas-productions
 repo: status
 
 sites:
   - name: Pappas Productions
     url: https://pappasproductions.com
     assignees:
-      - nick123pappas
+      - pappas-productions
   - name: Texas Voter
     url: https://texasvoters.app
     assignees:
-      - nick123pappas
+      - pappas-productions
   - name: BlueSwell
     url: https://blueswell.app
     assignees:
-      - nick123pappas
+      - pappas-productions
   - name: Lucky Us
     url: https://luckyusapp.app
     assignees:
-      - nick123pappas
+      - pappas-productions
   - name: Dateworthy
     url: https://dateworthy.pages.dev
     assignees:
-      - nick123pappas
+      - pappas-productions
 
 status-website:
   baseUrl: /status
